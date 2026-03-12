@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Decisions.MeetingTaskApi.Tests/Decisions.MeetingTaskApi.Tests.csproj" />
+  <Project Path="Decisions.MeetingTaskApi/Decisions.MeetingTaskApi.csproj" />
+</Solution>

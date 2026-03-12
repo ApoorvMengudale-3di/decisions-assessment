@@ -1,0 +1,8 @@
+namespace Decisions.MeetingTaskApi.Infrastructure;
+
+public class ApiException(int statusCode, string message) : Exception(message)
+{
+    public int StatusCode { get; } = statusCode;
+    public static ApiException NotFound(string message) => new(StatusCodes.Status404NotFound, message);
+    public static ApiException BadRequest(string message) => new(StatusCodes.Status400BadRequest, message);
+}
